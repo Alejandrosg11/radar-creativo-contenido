@@ -2,51 +2,51 @@
   "version": 1,
   "convocatorias": [
     {
-      "id": "premio-trazo-joven-2026",
-      "titulo": "Premio Trazo Joven",
-      "descripcion": "Concurso de ilustración para artistas emergentes.",
-      "categoria": "ilustracion, Diseño Gráfico",
-      "organizador": "Colectivo Trazo",
-      "alcance": "nacional mexico",
-      "premios": "Exposición de las obras seleccionadas.",
+      "id": "silent-manga-audition-2027",
+      "titulo": "Silent Manga Audition",
+      "descripcion": "Crea un Manga de entre 7 a 15 páginas.",
+      "categoria": "ilustracion, Diseño Gráfico, Manga",
+      "organizador": "Editorial COAMIX",
+      "alcance": "Internacional",
+      "premios": "Retroalimentación de un profesional de la industria.",
       "costo": "Gratis",
-      "cierre": "2026-11-29T00:00:00-06:00",
-      "enlaceOficial": "https://example.org/premio-trazo-joven",
+      "cierre": "2027-01-15",
+      "enlaceOficial": "https://www.manga-audition.com/sma25-a-kind-heart/",
       "imagen": {
-        "url": "https://example.org/carteles/trazo-joven.webp",
-        "alt": "Cartel del Premio Trazo Joven con una mano dibujando a tinta."
+        "url": "https://www.manga-audition.com/img/award-opening/sma25/header_pc.jpg",
+        "alt": "Crea un Manga de entre 7 a 15 páginas."
       }
     },
     {
-      "id": "Crea-tu-monstrup-2026",
-      "titulo": "Crea tu Monstruo",
-      "descripcion": "Concurso de ilustración para artistas emergentes.",
-      "categoria": "ilustracion",
-      "organizador": "XP-Pen",
-      "alcance": "internacional",
-      "premios": "1000 dolares.",
+      "id": "animayo-carteles-2027",
+      "titulo": "Concurso Internacional de Carteles Animayo 2027",
+      "descripcion": "Diseña el cartel oficial de la 22.ª edición del festival internacional de animación",
+      "categoria": "Ilustración, diseño gráfico",
+      "organizador": "Animayo - Damián Perea Producciones, S.L.",
+      "alcance": "Internacional",
+      "premios": "500 EUR brutos y será la imagen oficial del festival.",
       "costo": "Gratis",
-      "cierre": "2027-01-29T00:00:00-06:00",
-      "enlaceOficial": "https://example.org/premio-trazo-joven",
+      "cierre": "2026-12-31",
+      "enlaceOficial": "https://www.animayo.com/?accion=concurso_carteles&lang=es",
       "imagen": {
-        "url": "https://example.org/carteles/trazo-joven.webp",
-        "alt": "Crea tu monstruo."
+        "url": "",
+        "alt": "Concurso Internacional de Carteles Animayo Gran Canaria 2027"
       }
     },
     {
-      "id": "premio-trazo-joven-2026",
-      "titulo": "Cortometraje Animado",
-      "descripcion": "Concurso de ilustración para artistas emergentes.",
-      "categoria": "ilustracion, Animación, 3D",
-      "organizador": "SEGA",
-      "alcance": "nacional argentina",
-      "premios": "publicación impresa.",
+      "id": "fumetto-comic-2027",
+      "titulo": "Concurso Internacional de Cómic Fumetto 2027",
+      "descripcion": "Crea un cómic bajo la temática «Blubb», una onomatopeya que evoca el sonido de las burbujas.",
+      "categoria": "Cómic",
+      "organizador": "Fumetto Comic Festival Luzern",
+      "alcance": "Internacional",
+      "premios": "Primer lugar: 1111 CHF.",
       "costo": "Gratis",
-      "cierre": "2026-12-29T00:00:00-06:00",
-      "enlaceOficial": "https://example.org/premio-trazo-joven",
+      "cierre": "2026-12-01",
+      "enlaceOficial": "https://www.fumetto.ch/info/news?item=wettbewerb-2027",
       "imagen": {
-        "url": "https://example.org/carteles/trazo-joven.webp",
-        "alt": "Cortometraje animado."
+        "url": "",
+        "alt": "Blubb - Concurso Internacional de Cómic Fumetto 2027"
       }
     }
   ]
