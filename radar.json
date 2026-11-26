@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "convocatorias": [
+    {
+      "id": "premio-trazo-joven-2026",
+      "titulo": "Premio Trazo Joven",
+      "descripcion": "Concurso de ilustración para artistas emergentes.",
+      "categoria": "ilustracion, Diseño Gráfico",
+      "organizador": "Colectivo Trazo",
+      "alcance": "nacional mexico",
+      "premios": "Exposición de las obras seleccionadas.",
+      "costo": "Gratis",
+      "cierre": "2026-11-29T00:00:00-06:00",
+      "enlaceOficial": "https://example.org/premio-trazo-joven",
+      "imagen": {
+        "url": "https://example.org/carteles/trazo-joven.webp",
+        "alt": "Cartel del Premio Trazo Joven con una mano dibujando a tinta."
+      }
+    },
+    {
+      "id": "Crea-tu-monstrup-2026",
+      "titulo": "Crea tu Monstruo",
+      "descripcion": "Concurso de ilustración para artistas emergentes.",
+      "categoria": "ilustracion",
+      "organizador": "XP-Pen",
+      "alcance": "internacional",
+      "premios": "1000 dolares.",
+      "costo": "Gratis",
+      "cierre": "2027-01-29T00:00:00-06:00",
+      "enlaceOficial": "https://example.org/premio-trazo-joven",
+      "imagen": {
+        "url": "https://example.org/carteles/trazo-joven.webp",
+        "alt": "Crea tu monstruo."
+      }
+    },
+    {
+      "id": "premio-trazo-joven-2026",
+      "titulo": "Cortometraje Animado",
+      "descripcion": "Concurso de ilustración para artistas emergentes.",
+      "categoria": "ilustracion, Animación, 3D",
+      "organizador": "SEGA",
+      "alcance": "nacional argentina",
+      "premios": "publicación impresa.",
+      "costo": "Gratis",
+      "cierre": "2026-12-29T00:00:00-06:00",
+      "enlaceOficial": "https://example.org/premio-trazo-joven",
+      "imagen": {
+        "url": "https://example.org/carteles/trazo-joven.webp",
+        "alt": "Cortometraje animado."
+      }
+    }
+  ]
+}
