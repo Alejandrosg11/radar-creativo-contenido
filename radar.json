@@ -32,22 +32,6 @@
         "url": "https://canaryislandsfilm.com/wp-content/uploads/2019/06/Animayo-min.jpg",
         "alt": "Concurso Internacional de Carteles Animayo Gran Canaria 2027"
       }
-    },
-    {
-      "id": "fumetto-comic-2027",
-      "titulo": "Cómic Fumetto 2027",
-      "descripcion": "Crea un cómic bajo la temática «Blubb», una onomatopeya que evoca el sonido de las burbujas.",
-      "categoria": "Cómic",
-      "organizador": "Fumetto Comic Festival Luzern",
-      "alcance": "Internacional",
-      "premios": "Primer lugar: 1111 CHF.",
-      "costo": "Gratis",
-      "cierre": "2026-12-01",
-      "enlaceOficial": "https://www.fumetto.ch/info/news?item=wettbewerb-2027",
-      "imagen": {
-        "url": "https://admin.fumetto.ch/uploads/large_FUMETTO_2027_WETTBEWERB_Slider_8c9b08b7cf.png",
-        "alt": "Blubb - Concurso Internacional de Cómic Fumetto 2027"
-      }
     }
   ]
 }
